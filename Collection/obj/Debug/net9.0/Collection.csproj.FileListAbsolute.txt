@@ -1,0 +1,14 @@
+/home/ann0va/RiderProjects/Collection/Collection/bin/Debug/net9.0/Collection
+/home/ann0va/RiderProjects/Collection/Collection/bin/Debug/net9.0/Collection.deps.json
+/home/ann0va/RiderProjects/Collection/Collection/bin/Debug/net9.0/Collection.runtimeconfig.json
+/home/ann0va/RiderProjects/Collection/Collection/bin/Debug/net9.0/Collection.dll
+/home/ann0va/RiderProjects/Collection/Collection/bin/Debug/net9.0/Collection.pdb
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.GeneratedMSBuildEditorConfig.editorconfig
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.AssemblyInfoInputs.cache
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.AssemblyInfo.cs
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.csproj.CoreCompileInputs.cache
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.dll
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/refint/Collection.dll
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.pdb
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/Collection.genruntimeconfig.cache
+/home/ann0va/RiderProjects/Collection/Collection/obj/Debug/net9.0/ref/Collection.dll
